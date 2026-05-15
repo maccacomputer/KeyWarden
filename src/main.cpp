@@ -1,7 +1,7 @@
 #include <iostream>
 
 int main() {
-	std::cout << "Hello World\n";
+	std::cout << "== WORD IN PROGRESS FOR KEYWARDEN ==\n";
 
 	return 0;
 }
